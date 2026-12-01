@@ -1,5 +1,4 @@
 
-
 import type { UserProfile } from "@/lib/api/types";
 import { UserDrops } from "./drops/UserDrops";
 import { Suspense } from "react";
